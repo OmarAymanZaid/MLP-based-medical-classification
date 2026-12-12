@@ -1,0 +1,21 @@
+
+# Data manipulation
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# Deep Learning
+torch
+
+# Demo interface
+gradio
+
+# Notebook environment
+jupyter
+ipykernel
