@@ -1,3 +1,9 @@
+"""
+
+python app/app.py
+
+"""
+
 from pathlib import Path
 
 import gradio as gr
@@ -341,6 +347,6 @@ demo = gr.Interface(
 
 if __name__ == "__main__":
     demo.launch(
-        share=False,
+        share=True,
         debug=True,
     )
